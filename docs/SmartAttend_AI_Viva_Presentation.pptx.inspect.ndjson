@@ -1,0 +1,71 @@
+{"kind":"deck","id":"pr/hts0bo","name":"Deck"}
+{"kind":"layout","layoutId":"b8580771-8f1b-4036-ab93-e364ecbabd75","name":"Master","type":"master"}
+{"kind":"layout","layoutId":"360833e2-0dd0-4c0f-b8e6-a6e079422fcc","name":"Title Slide","type":"title"}
+{"kind":"slide","id":"sl/3fyka6","slide":1,"title":"SMARTATTEND AI","textShapes":3}
+{"kind":"textbox","id":"sh/sf258j6l","slide":1,"text":"SMARTATTEND AI","textPreview":"SMARTATTEND AI","textChars":14,"textLines":1,"bbox":[72,85,800,36]}
+{"kind":"textbox","id":"sh/retofepg","slide":1,"text":"AI-Based Smart Attendance\nSystem Using Pattern Recognition","textPreview":"AI-Based Smart Attendance | System Using Pattern Recognition","textChars":58,"textLines":2,"bbox":[72,155,1000,155]}
+{"kind":"textbox","id":"sh/qtkn69ov","slide":1,"text":"Presented by Akash | Guided by Dr. Priya Sharma\nComputer Science and Engineering | Simogas Institute of Technology (SIT Nagpur) | 2023-27","textPreview":"Presented by Akash | Guided by Dr. Priya Sharma | Computer Science and Engineering | Simogas Institute of Technology (SIT Nagpur) | 2023-27","textChars":137,"textLines":2,"bbox":[72,510,1050,70]}
+{"kind":"notes","id":"nt/3fyka6","slide":1,"text":""}
+{"kind":"slide","id":"sl/f5fyu3","slide":2,"title":"THE PROBLEM","textShapes":4}
+{"kind":"shape","id":"sh/6xcbi9sf","slide":2,"bbox":[0,0,20,720]}
+{"kind":"textbox","id":"sh/tk3udob6","slide":2,"text":"THE PROBLEM","textPreview":"THE PROBLEM","textChars":11,"textLines":1,"bbox":[72,48,600,28]}
+{"kind":"textbox","id":"sh/8jutkjal","slide":2,"text":"Manual attendance consumes time and is hard to audit","textPreview":"Manual attendance consumes time and is hard to audit","textChars":52,"textLines":1,"bbox":[72,96,1120,75]}
+{"kind":"textbox","id":"sh/ju1c7et4","slide":2,"text":"- Roll calls interrupt classroom teaching\n- Hand-written records can contain errors\n- Proxy attendance is difficult to detect\n- Faculty need a quick, reviewable record","textPreview":"- Roll calls interrupt classroom teaching | - Hand-written records can contain errors | - Proxy attendance is difficult to detect | - Fac...","textChars":167,"textLines":4,"bbox":[72,195,1080,390]}
+{"kind":"textbox","id":"sh/ytsbe9cj","slide":2,"text":"SmartAttend AI | SIT Nagpur | CSE 2023-27","textPreview":"SmartAttend AI | SIT Nagpur | CSE 2023-27","textChars":41,"textLines":1,"bbox":[72,665,800,20]}
+{"kind":"notes","id":"nt/f5fyu3","slide":2,"text":""}
+{"kind":"slide","id":"sl/dgk40i","slide":3,"title":"THE OBJECTIVE","textShapes":4}
+{"kind":"shape","id":"sh/dkrmdkbq","slide":3,"bbox":[0,0,20,720]}
+{"kind":"textbox","id":"sh/qh032psf","slide":3,"text":"THE OBJECTIVE","textPreview":"THE OBJECTIVE","textChars":13,"textLines":1,"bbox":[72,48,600,28]}
+{"kind":"textbox","id":"sh/ri9kbut0","slide":3,"text":"Automate attendance while retaining instructor control","textPreview":"Automate attendance while retaining instructor control","textChars":54,"textLines":1,"bbox":[72,96,1120,75]}
+{"kind":"textbox","id":"sh/4fil0fa9","slide":3,"text":"- Identify enrolled, consenting students from a webcam\n- Run entirely offline on a laptop\n- Reject unknown faces and prevent duplicates\n- Provide searchable records and CSV reports","textPreview":"- Identify enrolled, consenting students from a webcam | - Run entirely offline on a laptop | - Reject unknown faces and prevent duplicat...","textChars":180,"textLines":4,"bbox":[72,195,1080,390]}
+{"kind":"textbox","id":"sh/pgr29kbu","slide":3,"text":"SmartAttend AI | SIT Nagpur | CSE 2023-27","textPreview":"SmartAttend AI | SIT Nagpur | CSE 2023-27","textChars":41,"textLines":1,"bbox":[72,665,800,20]}
+{"kind":"notes","id":"nt/dgk40i","slide":3,"text":""}
+{"kind":"slide","id":"sl/6zpssx","slide":4,"title":"SYSTEM DESIGN","textShapes":4}
+{"kind":"shape","id":"sh/kzmlk3ut","slide":4,"bbox":[0,0,20,720]}
+{"kind":"textbox","id":"sh/jydkbyd8","slide":4,"text":"SYSTEM DESIGN","textPreview":"SYSTEM DESIGN","textChars":13,"textLines":1,"bbox":[72,48,600,28]}
+{"kind":"textbox","id":"sh/yx43itcn","slide":4,"text":"A local pipeline connects camera to an auditable record","textPreview":"A local pipeline connects camera to an auditable record","textChars":55,"textLines":1,"bbox":[72,96,1120,75]}
+{"kind":"textbox","id":"sh/xwv29ov2","slide":4,"text":"1. Enroll students and capture consented samples\n2. Haar cascade detects faces\n3. LBPH compares local face-pattern descriptors\n4. A distance threshold accepts or rejects a prediction\n5. SQLite saves one record per student, subject, and day","textPreview":"1. Enroll students and capture consented samples | 2. Haar cascade detects faces | 3. LBPH compares local face-pattern descriptors | 4. A...","textChars":239,"textLines":5,"bbox":[72,195,1080,390]}
+{"kind":"textbox","id":"sh/wvmlgjuh","slide":4,"text":"SmartAttend AI | SIT Nagpur | CSE 2023-27","textPreview":"SmartAttend AI | SIT Nagpur | CSE 2023-27","textChars":41,"textLines":1,"bbox":[72,665,800,20]}
+{"kind":"notes","id":"nt/6zpssx","slide":4,"text":""}
+{"kind":"slide","id":"sl/260m3z","slide":5,"title":"DEMO DATA","textShapes":4}
+{"kind":"shape","id":"sh/gfq903e9","slide":5,"bbox":[0,0,20,720]}
+{"kind":"textbox","id":"sh/fexsryxo","slide":5,"text":"DEMO DATA","textPreview":"DEMO DATA","textChars":9,"textLines":1,"bbox":[72,48,600,28]}
+{"kind":"textbox","id":"sh/udorytwj","slide":5,"text":"The SIT Nagpur CSE demonstration is ready to use","textPreview":"The SIT Nagpur CSE demonstration is ready to use","textChars":48,"textLines":1,"bbox":[72,96,1120,75]}
+{"kind":"textbox","id":"sh/tcfqpofy","slide":5,"text":"Students: Akash, Hardik, Arya\n\nSubjects:\n- Health Care Analysis\n- Predictive Analysis\n- Business Intelligence","textPreview":"Students: Akash, Hardik, Arya |  | Subjects: | - Health Care Analysis | - Predictive Analysis | - Business Intelligence","textChars":109,"textLines":6,"bbox":[72,195,1080,390]}
+{"kind":"textbox","id":"sh/sb69wjed","slide":5,"text":"SmartAttend AI | SIT Nagpur | CSE 2023-27","textPreview":"SmartAttend AI | SIT Nagpur | CSE 2023-27","textChars":41,"textLines":1,"bbox":[72,665,800,20]}
+{"kind":"notes","id":"nt/260m3z","slide":5,"text":""}
+{"kind":"slide","id":"sl/u5zyh7","slide":6,"title":"PATTERN RECOGNITION","textShapes":4}
+{"kind":"shape","id":"sh/on6hsjqt","slide":6,"bbox":[0,0,20,720]}
+{"kind":"textbox","id":"sh/nmx0ze98","slide":6,"text":"PATTERN RECOGNITION","textPreview":"PATTERN RECOGNITION","textChars":19,"textLines":1,"bbox":[72,48,600,28]}
+{"kind":"textbox","id":"sh/2lozq98n","slide":6,"text":"LBPH is explainable and suitable for an offline PBL prototype","textPreview":"LBPH is explainable and suitable for an offline PBL prototype","textChars":61,"textLines":1,"bbox":[72,96,1120,75]}
+{"kind":"textbox","id":"sh/xczi5ora","slide":6,"text":"- Grayscale face images are normalized to 200 x 200\n- Local Binary Patterns describe neighboring-pixel texture\n- Regional histograms form the face descriptor\n- Lower LBPH distance means a closer match\n- The threshold is calibrated using actual classroom lighting","textPreview":"- Grayscale face images are normalized to 200 x 200 | - Local Binary Patterns describe neighboring-pixel texture | - Regional histograms ...","textChars":262,"textLines":5,"bbox":[72,195,1080,390]}
+{"kind":"textbox","id":"sh/crqhwjqp","slide":6,"text":"SmartAttend AI | SIT Nagpur | CSE 2023-27","textPreview":"SmartAttend AI | SIT Nagpur | CSE 2023-27","textChars":41,"textLines":1,"bbox":[72,665,800,20]}
+{"kind":"notes","id":"nt/u5zyh7","slide":6,"text":""}
+{"kind":"slide","id":"sl/a5cnvq","slide":7,"title":"SAFEGUARDS","textShapes":4}
+{"kind":"shape","id":"sh/sv61ov69","slide":7,"bbox":[0,0,20,720]}
+{"kind":"textbox","id":"sh/rux0fapo","slide":7,"text":"SAFEGUARDS","textPreview":"SAFEGUARDS","textChars":10,"textLines":1,"bbox":[72,48,600,28]}
+{"kind":"textbox","id":"sh/6tojm5o3","slide":7,"text":"Recognition and privacy controls are built into the workflow","textPreview":"Recognition and privacy controls are built into the workflow","textChars":60,"textLines":1,"bbox":[72,96,1120,75]}
+{"kind":"textbox","id":"sh/1kzilknq","slide":7,"text":"- Unknown faces never create attendance\n- Configurable recognition threshold\n- Database rule prevents duplicate entries\n- Admin-only enrollment, training, and record management\n- Local data deletion is available for every student","textPreview":"- Unknown faces never create attendance | - Configurable recognition threshold | - Database rule prevents duplicate entries | - Admin-onl...","textChars":229,"textLines":5,"bbox":[72,195,1080,390]}
+{"kind":"textbox","id":"sh/gjq1sf65","slide":7,"text":"SmartAttend AI | SIT Nagpur | CSE 2023-27","textPreview":"SmartAttend AI | SIT Nagpur | CSE 2023-27","textChars":41,"textLines":1,"bbox":[72,665,800,20]}
+{"kind":"notes","id":"nt/a5cnvq","slide":7,"text":""}
+{"kind":"slide","id":"sl/56dgnz","slide":8,"title":"TESTING","textShapes":4}
+{"kind":"shape","id":"sh/8r65sf21","slide":8,"bbox":[0,0,20,720]}
+{"kind":"textbox","id":"sh/nqxojalg","slide":8,"text":"TESTING","textPreview":"TESTING","textChars":7,"textLines":1,"bbox":[72,48,600,28]}
+{"kind":"textbox","id":"sh/mponq5kv","slide":8,"text":"Core application safeguards have automated test coverage","textPreview":"Core application safeguards have automated test coverage","textChars":56,"textLines":1,"bbox":[72,96,1120,75]}
+{"kind":"textbox","id":"sh/xgz6pk3i","slide":8,"text":"Passed checks:\n- Login protection for admin pages\n- Student enrollment workflow\n- Duplicate-attendance database constraint\n\nLive demo checks: known face, unknown face, lighting, CSV export, and record correction.","textPreview":"Passed checks: | - Login protection for admin pages | - Student enrollment workflow | - Duplicate-attendance database constraint |  | Liv...","textChars":212,"textLines":6,"bbox":[72,195,1080,390]}
+{"kind":"textbox","id":"sh/wvqpwf2d","slide":8,"text":"SmartAttend AI | SIT Nagpur | CSE 2023-27","textPreview":"SmartAttend AI | SIT Nagpur | CSE 2023-27","textChars":41,"textLines":1,"bbox":[72,665,800,20]}
+{"kind":"notes","id":"nt/56dgnz","slide":8,"text":""}
+{"kind":"slide","id":"sl/xouz0g","slide":9,"title":"FUTURE SCOPE","textShapes":4}
+{"kind":"shape","id":"sh/fy54n2xs","slide":9,"bbox":[0,0,20,720]}
+{"kind":"textbox","id":"sh/gze5w7yd","slide":9,"text":"FUTURE SCOPE","textPreview":"FUTURE SCOPE","textChars":12,"textLines":1,"bbox":[72,48,600,28]}
+{"kind":"textbox","id":"sh/h07mpcfy","slide":9,"text":"This prototype can grow with stronger institutional controls","textPreview":"This prototype can grow with stronger institutional controls","textChars":60,"textLines":1,"bbox":[72,96,1120,75]}
+{"kind":"textbox","id":"sh/21gnyhgj","slide":9,"text":"- Liveness detection\n- Class-session scheduling and faculty accounts\n- Encryption and role-based access\n- Consent-based accuracy evaluation\n- Deeper recognition models where appropriate","textPreview":"- Liveness detection | - Class-session scheduling and faculty accounts | - Encryption and role-based access | - Consent-based accuracy ev...","textChars":185,"textLines":5,"bbox":[72,195,1080,390]}
+{"kind":"textbox","id":"sh/32p4rmx4","slide":9,"text":"SmartAttend AI | SIT Nagpur | CSE 2023-27","textPreview":"SmartAttend AI | SIT Nagpur | CSE 2023-27","textChars":41,"textLines":1,"bbox":[72,665,800,20]}
+{"kind":"notes","id":"nt/xouz0g","slide":9,"text":""}
+{"kind":"slide","id":"sl/azs2io","slide":10,"title":"CONCLUSION","textShapes":4}
+{"kind":"shape","id":"sh/83mlwrmt","slide":10,"bbox":[0,0,20,720]}
+{"kind":"textbox","id":"sh/72dknm58","slide":10,"text":"CONCLUSION","textPreview":"CONCLUSION","textChars":10,"textLines":1,"bbox":[72,48,600,28]}
+{"kind":"textbox","id":"sh/m143u14n","slide":10,"text":"SmartAttend AI demonstrates a complete local recognition workflow","textPreview":"SmartAttend AI demonstrates a complete local recognition workflow","textChars":65,"textLines":1,"bbox":[72,96,1120,75]}
+{"kind":"textbox","id":"sh/h8fmtgna","slide":10,"text":"Capture -> Train -> Recognize -> Validate -> Record -> Report\n\nThe project integrates computer vision, a web dashboard, SQLite records, automated tests, reporting, and privacy-aware controls.\n\nThank you","textPreview":"Capture -> Train -> Recognize -> Validate -> Record -> Report |  | The project integrates computer vision, a web dashboard, SQLite record...","textChars":202,"textLines":5,"bbox":[72,195,1080,390]}
+{"kind":"textbox","id":"sh/w76l0bm5","slide":10,"text":"SmartAttend AI | SIT Nagpur | CSE 2023-27","textPreview":"SmartAttend AI | SIT Nagpur | CSE 2023-27","textChars":41,"textLines":1,"bbox":[72,665,800,20]}
+{"kind":"notes","id":"nt/azs2io","slide":10,"text":""}

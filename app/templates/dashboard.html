@@ -1,0 +1,45 @@
+{% extends 'base.html' %}{% block content %}<script src="https://cdn.jsdelivr.net/npm/chart.js"></script><header><div><div class="eyebrow">ADMIN CONSOLE</div><h1>Good day, {{ session.username }}.</h1><p>Manage enrollment, train the recognizer, and record attendance safely.</p></div><a class="button" href="{{ url_for('main.attendance') }}">Start attendance</a></header><section class="metrics"><article><b>{{ stats.students }}</b><span>Active students</span></article><article><b>{{ stats.today }}</b><span>Marked today</span></article><article><b>{{ stats.subjects }}</b><span>Subjects</span></article><article class="{{ 'ready' if stats.model_ready else 'attention' }}"><b>{{ 'Ready' if stats.model_ready else 'Not trained' }}</b><span>Recognition model</span></article></section><section class="two-col"><article class="panel"><h2>7-Day Attendance Trend</h2><div style="height: 220px; position: relative;"><canvas id="trendChart"></canvas></div></article><article class="panel"><h2>Subject Breakdown</h2><div style="height: 220px; position: relative;"><canvas id="subjectChart"></canvas></div></article></section><section class="panel"><h2>Recent attendance</h2>{% if recent %}<table><tr><th>Student</th><th>Subject</th><th>Date</th><th>LBPH distance</th></tr>{% for row in recent %}<tr><td><div style="display: flex; align-items: center; gap: 8px;"><img src="{{ url_for('main.student_avatar', student_id=row.student_id) }}" alt="Photo" style="width: 32px; height: 32px; border-radius: 50%; object-fit: cover;"><div><strong>{{ row.name }}</strong> <small class="muted">{{ row.roll_number }}</small></div></div></td><td><span class="badge" style="background: #E2E8F0; padding: 2px 8px; border-radius: 6px; font-weight: bold;">{{ row.subject }}</span></td><td>{{ row.attendance_date }}</td><td>{{ '%.1f'|format(row.confidence) }}</td></tr>{% endfor %}</table>{% else %}<p class="muted">No attendance has been recorded yet.</p>{% endif %}</section><script>
+document.addEventListener("DOMContentLoaded", function() {
+  const chartData = JSON.parse({{ chart_data|tojson }});
+  
+  // Trend Line Chart
+  new Chart(document.getElementById('trendChart'), {
+    type: 'line',
+    data: {
+      labels: chartData.daily_labels,
+      datasets: [{
+        label: 'Attendance Count',
+        data: chartData.daily_counts,
+        borderColor: '#2563EB',
+        backgroundColor: 'rgba(37, 99, 235, 0.1)',
+        borderWidth: 3,
+        fill: true,
+        tension: 0.3
+      }]
+    },
+    options: {
+      responsive: true,
+      maintainAspectRatio: false,
+      plugins: { legend: { display: false } },
+      scales: { y: { beginAtZero: true, ticks: { precision: 0 } } }
+    }
+  });
+
+  // Subject Doughnut Chart
+  new Chart(document.getElementById('subjectChart'), {
+    type: 'doughnut',
+    data: {
+      labels: chartData.subj_labels,
+      datasets: [{
+        data: chartData.subj_counts,
+        backgroundColor: ['#3B82F6', '#10B981', '#F59E0B', '#8B5CF6', '#EC4899']
+      }]
+    },
+    options: {
+      responsive: true,
+      maintainAspectRatio: false,
+      plugins: { legend: { position: 'right' } }
+    }
+  });
+});
+</script>{% endblock %}
